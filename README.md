@@ -40,9 +40,9 @@ December 17, 2026: This README file is not finished yet and will be updated soon
 
 ## 📑 Table of contents
 
-ℹ️ [Project description](#-project_description)
+ℹ️ [Project description](#-project-description)
 
-⚙️ [Main function](#-main-function)
+⚙️ [Main function](#-main-functions)
 
 🚀 [Quickstart](#-quickstart)
 
