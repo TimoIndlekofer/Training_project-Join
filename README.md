@@ -26,26 +26,55 @@
 
 <div align="center">
 
-🌐 Live-Ansicht des Projekts: 👉 [GitHub Pages](https://romanbuchdev.github.io/Join/) 👉 [FTP-Server](https://join-3233.developerakademie.net/)
+🌐 Live-Ansicht des Projekts: 👉 [GitHub Pages]() (will follow)
 
 </div>
 
-## 👩‍💻 Contributors
 
-- **Alex Epp** (GitHub: [AlexEppDev](https://github.com/AlexEppDev))
-- **Elena Hiener** (GitHub: [ElenaH-2026](https://github.com/ElenaH-2026))
-- **Roman Buchmüller** (GitHub: [RomanbuchDev](https://github.com/RomanbuchDev))
-- **Timo Indlekofer** (GitHub: [TimoIndlekofer](https://github.com/TimoIndlekofer))
 
-👉 hier gehts zum [Projekt-Wiki](https://github.com/RomanbuchDev/Join/wiki)
+## ℹ️ Important information
+
+December 17, 2026: This README file is not finished yet and will be updated soon.
+
+
 
 ## 📑 Inhaltsverzeichnis
+
+ℹ️ [Project description](#-project_description)
+
+⚙️ [Main function](#-main-function)
 
 🚀 [Quickstart](#-quickstart)
 
 🗂️ [Projektstruktur](#-projektstruktur)
 
 📝 [Disclaimer](#-disclaimer)
+
+
+
+## ℹ️ Project description
+
+Training project of a web-based task and contact management system based on Kanban method. It was developed using HTML, CSS, JavaScript and Firebase.
+
+
+
+## ⚙️ Main function
+
+| Function | Description |
+| :--- | :---: |
+| User authentication | Sign-up, log-in with E-Mail and passwort as well as guest log-in for quick testing without account. |
+| Task management (Kanban-Board) | Create, edit and delete tasks and move them between different status columns with Drag & Drop function. |
+| Contact management | Create, edit and delete contacts and assign them directly to a single task. |
+| Realtime database | Synchronization of all data with Firebase Realtime database. |
+| Responsive design | Optimized for mobile, tablet and desktop. |
+
+
+
+## 🧑‍💻 My part in the team project
+
+Information will follow soon.
+
+
 
 ## 🚀 Quickstart
 
@@ -90,6 +119,8 @@ http://localhost:<live-server-port>
 ```text
 http://<deine_ip>:<live-server-port>
 ```
+
+
 
 ## 📁 Projektstruktur
 
@@ -168,7 +199,23 @@ http://<deine_ip>:<live-server-port>
         contact-utils.js
 ```
 
+
+
+## 👩‍💻 Contributors
+
+- **Alex Epp** (GitHub: [AlexEppDev](https://github.com/AlexEppDev))
+- **Elena Hiener** (GitHub: [ElenaH-2026](https://github.com/ElenaH-2026))
+- **Roman Buchmüller** (GitHub: [RomanbuchDev](https://github.com/RomanbuchDev))
+- **Timo Indlekofer** (GitHub: [TimoIndlekofer](https://github.com/TimoIndlekofer))
+
+👉 hier gehts zum [Projekt-Wiki]() (willl follow)
+
+
+
 ## 📝 Disclaimer
 
 > [!NOTE]
 > Dieses Projekt ist ein reines Übungsprojekt und ist zu Lernzwecken im Zuge unserer Weiterbildung bei der [Developer Akademie](https://developerakademie.com) entstanden.
+>
+> 
+> This project is only a training project and was created for educational purposes as part of our continuing education at [Developer Akademie](https://developerakademie.com).
