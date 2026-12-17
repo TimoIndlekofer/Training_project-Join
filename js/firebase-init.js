@@ -15,13 +15,13 @@ import {
 // #region CONFIG
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBqzMjMR3tovxxV8gao0Up7JaYSZ4nJwc8",
-  authDomain: "join-7252c.firebaseapp.com",
-  databaseURL:
-    "https://join-7252c-default-rtdb.europe-west1.firebasedatabase.app",
-  projectId: "join-7252c",
-  messagingSenderId: "103364081217",
-  appId: "1:103364081217:web:76f0c6cf56e2c3acd4f8c0",
+  apiKey: "AIzaSyC-2mG81kM3JMEcT0UHo58mrRllqoqEUV4",
+  authDomain: "training-project-join.firebaseapp.com",
+  databaseURL: "https://training-project-join-default-rtdb.europe-west1.firebasedatabase.app",
+  projectId: "training-project-join",
+  storageBucket: "training-project-join.firebasestorage.app",
+  messagingSenderId: "34566492154",
+  appId: "1:34566492154:web:03fe5856ded172dbe35e43"
 };
 
 // #endregion
@@ -36,6 +36,6 @@ window.signInAnonymously = signInAnonymously;
 window.onAuthStateChanged = onAuthStateChanged;
 window.signOut = signOut;
 window.firebaseUrl =
-  "https://join-7252c-default-rtdb.europe-west1.firebasedatabase.app";
+  "https://training-project-join-default-rtdb.europe-west1.firebasedatabase.app";
 
 // #endregion

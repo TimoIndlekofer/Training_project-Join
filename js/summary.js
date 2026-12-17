@@ -25,7 +25,7 @@ async function init() {
 async function getSummaryData() {
   const idToken = await window.auth.currentUser.getIdToken();
   const response = await fetch(
-    `https://join-7252c-default-rtdb.europe-west1.firebasedatabase.app/tasks.json?auth=${idToken}`,
+    `https://training-project-join-default-rtdb.europe-west1.firebasedatabase.app/tasks.json?auth=${idToken}`,
   );
   const data = await response.json();
   tasks = Object.values(data);
