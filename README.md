@@ -58,7 +58,7 @@ Training project of a web-based task and contact management system based on Kanb
 
 
 
-## ⚙️ Main function
+## ⚙️ Main functions
 
 | Function | Description |
 | :--- | :---: |
