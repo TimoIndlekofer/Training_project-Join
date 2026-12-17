@@ -38,7 +38,7 @@ December 17, 2026: This README file is not finished yet and will be updated soon
 
 
 
-## 📑 Inhaltsverzeichnis
+## 📑 Table of contents
 
 ℹ️ [Project description](#-project_description)
 
@@ -208,7 +208,7 @@ http://<deine_ip>:<live-server-port>
 - **Roman Buchmüller** (GitHub: [RomanbuchDev](https://github.com/RomanbuchDev))
 - **Timo Indlekofer** (GitHub: [TimoIndlekofer](https://github.com/TimoIndlekofer))
 
-👉 hier gehts zum [Projekt-Wiki]() (willl follow)
+👉 click here to go to the [Projekt-Wiki]() (willl follow)
 
 
 
