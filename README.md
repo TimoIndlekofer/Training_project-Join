@@ -7,7 +7,7 @@
 
 
 
-
+<br>
 <div align="center">
 
 ![Learning Project](https://img.shields.io/badge/Learning_Project-Frontend-blue?style=for-the-badge)
@@ -21,7 +21,7 @@
 
 
 
-
+<br>
 <div align="center">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
     <img width="12" />
@@ -32,18 +32,17 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="40" alt="firebase logo" />
 
 </div>
-<img/>
 
 
 
 
+<br>
 
 <div align="center">
 
 🌐 Live-Demo of the project: 👉 [GitHub Pages]() (will follow)
 
 </div>
-
 
 
 
@@ -61,6 +60,8 @@
 
 
 
+<br>
+
 ## ℹ️ Project Description
 
 A training project of a web-based task and contact management system based on Kanban method. Developed as team project to optimize workflows - from task creation to contact assignment.
@@ -68,11 +69,12 @@ A training project of a web-based task and contact management system based on Ka
 
 
 
+<br>
 
 ## ⚙️ Main Functions
 
 | Function | Description |
-| :--- | :---: |
+| :--- | :--- |
 | User authentication | Sign-up and log-in with E-Mail and passwort as well as guest log-in for quick testing without account. |
 | Task management (Kanban-Board) | Create, edit and delete tasks and move them between different status columns with Drag & Drop function. |
 | Contact management | Create, edit and delete contacts and assign them directly to a single task. |
@@ -82,10 +84,12 @@ A training project of a web-based task and contact management system based on Ka
 
 
 
+<br>
 
 ## 🧑‍💻 Team & My part in the team project
 
-This project was developed in collaboration with **Alex Epp**, **Elena Hiener** and **Roman Buchmüller** using a Git workflow with feature branches and pull requests:
+This project was developed in collaboration with **Alex Epp**, **Elena Hiener** and **Roman Buchmüller** following agile **Scrum** principles, using a **Trello** board for task tracking, regular team meetings and a Git workflow with feature branches and pull requests.
+
 
 ### Team
 
@@ -93,7 +97,6 @@ This project was developed in collaboration with **Alex Epp**, **Elena Hiener** 
 - **Elena Hiener** (GitHub: [ElenaH-2026](https://github.com/ElenaH-2026))
 - **Roman Buchmüller** (GitHub: [RomanbuchDev](https://github.com/RomanbuchDev))
 - **Timo Indlekofer** (GitHub: [TimoIndlekofer](https://github.com/TimoIndlekofer))
-
 
 
 ### My responsibilities
@@ -106,6 +109,7 @@ This project was developed in collaboration with **Alex Epp**, **Elena Hiener** 
 
 
 
+<br>
 
 ## 🚀 Quickstart
 
@@ -116,6 +120,7 @@ This project was developed in collaboration with **Alex Epp**, **Elena Hiener** 
 
 
 
+<br>
 
 ## 📝 Disclaimer
 
