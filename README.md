@@ -39,7 +39,7 @@
 
 <div align="center">
 
-[Project Description](#-project-description) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Main Functions](#-main-functions) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Team & My part in the team project](#-team--my-part-in-the-team-project) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Quickstart](#-quickstart) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Disclaimer](#-disclaimer)
+[Project Description](#-project-description) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Main Functions](#-main-functions) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Team & My Contributions](#-team--my-contributions) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Quickstart](#-quickstart) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Disclaimer](#-disclaimer)
 
 </div>
 
@@ -57,15 +57,15 @@ A training project of a web-based task and contact management system based on Ka
 
 | Function                       | Description                                                                                             |
 | :----------------------------- | :------------------------------------------------------------------------------------------------------ |
-| User authentication            | Sign-up and log-in with E-Mail and passwort as well as guest log-in for quick testing without account.  |
-| Task management (Kanban-Board) | Create, edit and delete tasks and move them between different status columns with Drag & Drop function. |
-| Contact management             | Create, edit and delete contacts and assign them directly to a single task.                             |
-| Realtime database              | Synchronization of all data with Firebase Realtime Database.                                            |
-| Responsive design              | Optimized for mobile, tablet and desktop.                                                               |
+| User Authentication            | Sign-up and log-in with E-Mail and passwort as well as guest log-in for quick testing without account.  |
+| Task Management (Kanban-Board) | Create, edit and delete tasks and move them between different status columns with Drag & Drop function. |
+| Contact Management             | Create, edit and delete contacts and assign them directly to a single task.                             |
+| Realtime Database              | Synchronization of all data with Firebase Realtime Database.                                            |
+| Responsive Design              | Optimized for mobile, tablet and desktop.                                                               |
 
 <br>
 
-## 🧑‍💻 Team & My part in the team project
+## 🧑‍💻 Team & My Contributions
 
 This project was developed in collaboration with **Alex Epp**, **Elena Hiener** and **Roman Buchmüller** following agile **Scrum** principles, using a **Trello** board for task tracking, regular team meetings and a Git workflow with feature branches and pull requests.
 
@@ -76,7 +76,7 @@ This project was developed in collaboration with **Alex Epp**, **Elena Hiener** 
 - **Roman Buchmüller** (GitHub: [RomanbuchDev](https://github.com/RomanbuchDev))
 - **Timo Indlekofer** (GitHub: [TimoIndlekofer](https://github.com/TimoIndlekofer))
 
-### My responsibilities
+### My Responsibilities
 
 - **Contact Management:** Developed the complete contacts page, enabling users to create, edit, delete and view contact details.
 - **Project Overview:** Built the overview page with project explanation and step-by-step guideline.
