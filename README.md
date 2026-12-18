@@ -47,13 +47,13 @@
 
 <br>
 
-## ℹ️ Project Description
+## 📋 Project Description
 
 A training project of a web-based task and contact management system based on Kanban method. Developed as team project to optimize workflows - from task creation to contact assignment.
 
 <br>
 
-## ⚙️ Main Functions
+## 🧩 Main Functions
 
 | Function                       | Description                                                                                             |
 | :----------------------------- | :------------------------------------------------------------------------------------------------------ |
@@ -65,7 +65,7 @@ A training project of a web-based task and contact management system based on Ka
 
 <br>
 
-## 🧑‍💻 Team & My Contributions
+## 👨‍💻 Team & My Contributions
 
 This project was developed in collaboration with **Alex Epp**, **Elena Hiener** and **Roman Buchmüller** following agile **Scrum** principles, using a **Trello** board for task tracking, regular team meetings and a Git workflow with feature branches and pull requests.
 
