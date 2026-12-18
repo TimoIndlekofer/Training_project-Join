@@ -40,7 +40,7 @@
 
 <div align="center">
 
-🌐 Live-Demo of the project: 👉 [GitHub Pages]() (will follow)
+🌐 Live-Demo of the project: 👉 [GitHub Pages](https://timoindlekofer.github.io/training_project-Join/)
 
 </div>
 
