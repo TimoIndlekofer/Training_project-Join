@@ -50,7 +50,7 @@
 ---
 <div align="center">
 
-[Project Description](#project-description) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Main Functions](#main-functions) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Team & My part in the team project](#team--my-part-of-the-project) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Quickstart](#quickstart) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Disclaimer](#disclaimer)
+[Project Description](#-project-description) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Main Functions](#-main-functions) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Team & My part in the team project](#-team--my-part-of-the-project) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Quickstart](#-quickstart) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Disclaimer](#-disclaimer)
 
 </div>
 
