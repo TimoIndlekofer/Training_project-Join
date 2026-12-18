@@ -31,7 +31,7 @@
 
 <div align="center">
 
-🌐 Live-Demo of the project: 👉 [GitHub Pages](https://timoindlekofer.github.io/training_project-Join/)
+🌐 Live-Demo of the project: 👉 [GitHub Pages](https://timoindlekofer.github.io/Training_project-Join/)
 
 </div>
 
@@ -87,7 +87,7 @@ This project was developed in collaboration with **Alex Epp**, **Elena Hiener** 
 
 ## 🚀 Quickstart
 
-1. Clone the repository: `https://github.com/TimoIndlekofer/training_project-Join`
+1. Clone the repository: `https://timoindlekofer.github.io/Training_project-Join/`
 2. Open the project folder in your code editor (e.g. VS Code).
 3. Start `index.html` using a local server tool (e.g. the **Live Server** extension).
 
