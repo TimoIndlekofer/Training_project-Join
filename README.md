@@ -1,16 +1,26 @@
 <div align="center">
 
-# Join
+# Join - Task & Contact Management Tool 
 
 </div>
+
+
+
+
 
 <div align="center">
 
-![Lernprojekt](https://img.shields.io/badge/Lernprojekt-Frontend-00939b?style=for-the-badge)
+![Learning Project](https://img.shields.io/badge/Learning_Project-Frontend-blue?style=for-the-badge)
 <img width="12" />
-![Projektstatus](https://img.shields.io/badge/Projektstatus-ongoing-f221e4?style=for-the-badge)
+![Project Status](https://img.shields.io/badge/Project_Status-Completed-brightgreen?style=for-the-badge)
+<img width="12" />
+![Team](https://img.shields.io/badge/Team-4_Members-purple?style=for-the-badge)
 
 </div>
+
+
+
+
 
 <div align="center">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
@@ -24,198 +34,90 @@
 </div>
 <img/>
 
+
+
+
+
 <div align="center">
 
-🌐 Live-Ansicht des Projekts: 👉 [GitHub Pages]() (will follow)
+🌐 Live-Demo of the project: 👉 [GitHub Pages]() (will follow)
 
 </div>
 
 
 
-## ℹ️ Important information
-
-December 17, 2026: This README file is not finished yet and will be updated soon.
 
 
+---
+<div align="center">
 
-## 📑 Table of contents
+[Project Description](#project-description) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Main Functions](#main-functions) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Team & My part in the team project](#team--my-part-of-the-project) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Quickstart](#quickstart) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Disclaimer](#disclaimer)
 
-ℹ️ [Project description](#-project-description)
+</div>
 
-⚙️ [Main function](#-main-functions)
-
-🚀 [Quickstart](#-quickstart)
-
-🗂️ [Projektstruktur](#-projektstruktur)
-
-📝 [Disclaimer](#-disclaimer)
+---
 
 
 
-## ℹ️ Project description
-
-Training project of a web-based task and contact management system based on Kanban method. It was developed using HTML, CSS, JavaScript and Firebase.
 
 
+## ℹ️ Project Description
 
-## ⚙️ Main functions
+A training project of a web-based task and contact management system based on Kanban method. Developed as team project to optimize workflows - from task creation to contact assignment.
+
+
+
+
+
+## ⚙️ Main Functions
 
 | Function | Description |
 | :--- | :---: |
-| User authentication | Sign-up, log-in with E-Mail and passwort as well as guest log-in for quick testing without account. |
+| User authentication | Sign-up and log-in with E-Mail and passwort as well as guest log-in for quick testing without account. |
 | Task management (Kanban-Board) | Create, edit and delete tasks and move them between different status columns with Drag & Drop function. |
 | Contact management | Create, edit and delete contacts and assign them directly to a single task. |
-| Realtime database | Synchronization of all data with Firebase Realtime database. |
+| Realtime database | Synchronization of all data with Firebase Realtime Database. |
 | Responsive design | Optimized for mobile, tablet and desktop. |
 
 
 
-## 🧑‍💻 My part in the team project
-
-Information will follow soon.
 
 
+## 🧑‍💻 Team & My part in the team project
 
-## 🚀 Quickstart
+This project was developed in collaboration with **Alex Epp**, **Elena Hiener** and **Roman Buchmüller** using a Git workflow with feature branches and pull requests:
 
-1. Repository klonen mit SSH:
-
-```bash
-git clone git@github.com:RomanbuchDev/Join.git
-```
-
-2. Oder: Repository klonen mit HTTPS:
-
-```bash
-git clone https://github.com/RomanbuchDev/Join.git
-```
-
-3. In das Verzeichnis wechseln:
-
-```bash
-cd Join
-```
-
-4. Installiere die Abhängigkeiten:
-
-```bash
-npm install
-```
-
-5. Starte deinen lokalen Entwicklungsserver:
-
-```text
-z.B. Live Server in VS Code
-```
-
-6. Öffne danach die URL im Browser auf deinem Computer:
-
-```text
-http://localhost:<live-server-port>
-```
-
-7. Oder öffne die URL im Browser auf deiner virtuellen Maschine:
-
-```text
-http://<deine_ip>:<live-server-port>
-```
-
-
-
-## 📁 Projektstruktur
-
-```text
-.
-│   .gitignore
-│   README.md
-│   LICENSE.md
-│   package.json
-│   package-lock.json
-│   index.html
-│   style.css
-│   script.js
-│
-├───.github/workflows/
-│       code-quality.yml
-│       deploy-ftp.yml
-│
-├───node_modules/ (-> .gitignore)
-│
-├───quality/
-│
-├───assets/
-│   ├───fonts/
-│   └───icons/
-│
-├───html/
-│       add-task.html
-│       board.html
-│       contacts.html
-│       greeting-page.html
-│       help.html
-│       imprint.html
-│       privacy-policy.html
-│       signup.html
-│       summary.html
-│
-├───css/
-│
-└───js/
-        firebase-backup.json
-        firebase-init.js
-        auth-service.js
-        login-status.js
-
-        template.js
-
-        login.js
-        signup.js
-        signup-validation.js
-
-        greeting-page.js
-        summary.js
-        summary-templates.js
-
-        task-storage.js
-
-        add-task.js
-        add-task-subtasks.js
-        add-task-assignees.js
-        add-task-templates.js
-        add-task-component-templates.js
-
-        board.js
-        board-dragdrop.js
-        board-overlay.js
-        board-overlay-add.js
-        board-overlay-delete.js
-        board-overlay-edit.js
-        board-search.js
-        board-templates.js
-        board-overlay-templates.js
-
-        contacts.js
-        contacts-dialog.js
-        contact-utils.js
-```
-
-
-
-## 👩‍💻 Contributors
+### Team
 
 - **Alex Epp** (GitHub: [AlexEppDev](https://github.com/AlexEppDev))
 - **Elena Hiener** (GitHub: [ElenaH-2026](https://github.com/ElenaH-2026))
 - **Roman Buchmüller** (GitHub: [RomanbuchDev](https://github.com/RomanbuchDev))
 - **Timo Indlekofer** (GitHub: [TimoIndlekofer](https://github.com/TimoIndlekofer))
 
-👉 click here to go to the [Projekt-Wiki]() (willl follow)
+
+
+### My responsibilities
+
+* **Contact Management:** Developed the complete contacts page, enabling users to create, edit, delete and view contact details.
+* **Project Overview:** Built the overview page with project explanation and step-by-step guideline.
+* **Shared UI Utilities & Error Handling:** Created reusable global helper functions - including a generic database connection error alert, toast notifications and loading spinner - integrated across the entire team's features.
+* **Cross-Browser QA & Debugging:** Conducted systematic testing across several browsers, documenting edge cases and providing root-cause analysis and solution proposals to support team bug fixes.   
+
+
+
+
+
+## 🚀 Quickstart
+
+1. Clone the repository: `https://github.com/TimoIndlekofer/training_project-Join`
+2. Open the project folder in your code editor (e.g. VS Code).
+3. Start `index.html` using a local server tool (e.g. the **Live Server** extension).
+
+
 
 
 
 ## 📝 Disclaimer
 
 > [!NOTE]
-> Dieses Projekt ist ein reines Übungsprojekt und ist zu Lernzwecken im Zuge unserer Weiterbildung bei der [Developer Akademie](https://developerakademie.com) entstanden.
->
-> 
 > This project is only a training project and was created for educational purposes as part of our continuing education at [Developer Akademie](https://developerakademie.com).
